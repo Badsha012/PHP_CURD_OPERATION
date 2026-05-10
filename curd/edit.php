@@ -1,5 +1,5 @@
 <?php
-include 'dbconnect.php';
+include('../dbconnect.php');
 $id = $_GET['id'];
 $res = mysqli_query($conn, "SELECT * FROM students WHERE id=$id");
 $row = mysqli_fetch_assoc($res);
